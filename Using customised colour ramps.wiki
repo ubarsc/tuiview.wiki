@@ -1,0 +1,81 @@
+A set of default colour ramps, derived from [[http://www.colorbrewer2.org|ColorBrewer]], is available.
+
+== Generalities ==
+
+Even though viewer is certainly more a data analysis framework than a data visualisation tool, it is worth noting that additional colour ramps can be added. Keep in mind that the choice of the colour ramp used to visualise your data can have [[http://diuf.unifr.ch/people/bertinie/visuale/2009/05/infovis_color_theory_in_few_li.html|a huge impact on the analysis' output and the way differences in the data are perceived]]. A particularly vicious example is [[http://blog.visual.ly/rainbow-color-scales/|the infamous "rainbow" colour ramp]] (here's [[http://www.research.ibm.com/people/l/lloydt/color/color.HTM|another classic read]]).
+
+== Custom ramps in viewer ==
+
+In viewer, colour ramps can be stored in a dedicated [[https://en.wikipedia.org/wiki/JSON|JSON]] file:
+* The file is not sensitive to indentation 
+* Comments are allowed (using JavaScript synthax)
+
+== Example colour ramps file ==
+
+{{{
+#!javascript
+
+[
+  {
+    // A customised palette
+    "name" : "ColorCombo 378", // The name of the palette will be displayed in a drop-down list of the graphical interface
+    // The fields "author" and "comments" are not used (yet) by the interface, they are just optional metadata.
+    "author" : "ComboCentral", 
+    "comments" : "http://www.colorcombos.com/color-schemes/221/ColorCombo221.html", // Some free text goes here. For example a contact or licence.
+    "type" : "Sequential", // The "type" field describes the kind of the palette
+    /*
+    Describes the colours used to generate the ramp
+    In this instance, RGB triplets are used
+    */
+    "description" : {
+      "red" : "26 31 114 222 209",
+      "green" : "32 120 176 219 63",
+      "blue" : "44 114 149 167 49"
+    }
+  },
+
+  {
+    // Terrain palette for DEMs
+    "name" : "Terrain",
+    "author" : "",
+    "comments" : "Copied from the terrain.colors function in R",
+    "type" : "Sequential",
+    "description" : {
+      "red" : "0 45 99 160 230 232 235 237 240 242",
+      "green" : "166 182 198 214 230 195 178 180 201 242",
+      "blue" : "0 0 0 0 0 46 94 142 192 242"
+    }
+  },
+
+  {
+    /* 
+    Palette colours can also be expressed 
+    using hexadecimal codes
+    */
+    "name" : "ColorCombo 221",
+    "author" : "ComboCentral",
+    "comments" : "http://www.colorcombos.com/color-schemes/221/ColorCombo221.html",
+    "type" : "Sequential",
+    "description" : {
+      "hex" : "#1C263C #313C53 #455268 #B6C0D2 #9CFF00 #FFFFFF"
+    }
+  }
+
+]
+
+
+}}}
+
+== Loading custom colour ramps in viewer ==
+
+The presence of a custom colour ramps file is tested through an [[http://en.wikipedia.org/Environment_variable|environment variable]] named {{{VIEWER_EXTRA_RAMP}}}. 
+
+On Unix:
+
+{{{
+#!bash
+
+export TUIVIEW_EXTRA_RAMP="/usr/local/src/viewer/custompalettes.json"
+}}}
+
+If a (correctedly formatted) file is present, it is loaded, and additional colour ramps are added to the default set.
