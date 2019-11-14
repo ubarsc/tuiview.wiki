@@ -2,20 +2,20 @@
 
 Here are some pages describing each window:
 
-* [[Main%20Window|Main Window]]
-* [[Query%20Window|Query Window]]
-* [[Layer%20Window|Layer Window]]
-* [[Stretch%20Window|Stretch Window]]
-* [[Default%20Stretch|Default Stretch]]
-* [[Profile%20Window|Profile Window]]
+* [[Main-Window|Main Window]]
+* [[Query-Window|Query Window]]
+* [[Layer-Window|Layer Window]]
+* [[Stretch-Window|Stretch Window]]
+* [[Default-Stretch|Default Stretch]]
+* [[Profile-Window|Profile Window]]
 
 Other bits of functionality:
 
-* [[Surrogate%20Color%20Tables|Surrogate Color Tables]]
-* [[Using%20customised%20colour%20ramps|Using customised colour ramps]]
+* [[Surrogate-Color-Tables|Surrogate Color Tables]]
+* [[Using-customised-colour-ramps|Using customised colour ramps]]
 * [[Plugins|Plugins]]
 * [[Embedding|Embedding TuiView Windows and Widgets in another application]]
 * [[Command line interface|Command line interface]]
-* [[Saving%20Images%20From%20Python|Saving Images From Python]]
+* [[Saving-Images-From-Python|Saving Images From Python]]
 * [[Environment Variables|Environment Variables]]
 
