@@ -50,7 +50,7 @@ Make the Cursor smaller
 
 Note that although the variables are numpy arrays, be careful using functions such as min(), mean() as your function will be evaluated multiple times - once for each 'block' of attribute values.
 
-The intention is that once you have obtained the thresholds you require for the classification you can use the numpy expression that was used in conjunction with the [[https://bitbucket.org/chchrsc/rios/wiki/applier/ratapplier|RIOS 'ratapplier' module]] to create a processing script that can process all your images. 
+The intention is that once you have obtained the thresholds you require for the classification you can use the numpy expression that was used in conjunction with the  [http://www.rioshome.org/en/latest/rios_ratapplier.html RIOS 'ratapplier' module] to create a processing script that can process all your images. 
 
 Some special values are also available:
 * 'row' is a numpy array that contains the row numbers
@@ -107,7 +107,7 @@ In thematic mode there is a menu that appears when you right click a column head
 
 [Update]Allows you to set the selected rows in the column to a value or values. You supply a Python expression that is then evaluated to get the value(s) to assign to the column. Like the 'Select using Expression' button above, the columns are available as numpy arrays. Either supply a constant to have all selected rows set to that value or an expression that includes other column(s) to set different values to different rows (eg 'column_a * 3'). The same special values are also available. 
 
-This is intended to allow you to save intermediate values, or just do a classification on a single image. For processing multiple images the [[https://bitbucket.org/chchrsc/rios/wiki/applier/ratapplier|RIOS 'ratapplier' module]] is highly recommended.
+This is intended to allow you to save intermediate values, or just do a classification on a single image. For processing multiple images the [http://www.rioshome.org/en/latest/rios_ratapplier.html RIOS 'ratapplier' module] is highly recommended.
 
 Note that although the variables are numpy arrays, be careful using functions such as min(), mean() as your function will be evaluated multiple times - once for each 'block' of attribute values.
 
