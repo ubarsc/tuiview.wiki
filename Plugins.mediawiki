@@ -9,12 +9,22 @@ Your plugin must have the extension .py and be a normally import-able module wit
 * action
 
 name(), author() and description() take no parameters and simply return the name of the plugin, and the author respectively. action() takes 2 parameters: a constant to describe the action that has happened, and an object that is relevant. Here are the constants and objects that will be passed to action():
-|=constant|=object|
-|pluginmanager.PLUGIN_ACTION_INIT|[[http://tuiview.readthedocs.io/en/latest/tuiview_geolinkedviewers.html#tuiview.geolinkedviewers.GeolinkedViewers|GeolinkedViewers]]|
-|pluginmanager.PLUGIN_ACTION_NEWVIEWER|[[http://tuiview.readthedocs.io/en/latest/tuiview_viewerwindow.html#tuiview.viewerwindow.ViewerWindow|ViewerWindow]]|
-|pluginmanager.PLUGIN_ACTION_NEWQUERY|[[http://tuiview.readthedocs.io/en/latest/tuiview_querywindow.html#tuiview.querywindow.QueryDockWidget|QueryDockWidget]]|
 
-Information on the internal classes of TuiView can be found at the [[http://tuiview.readthedocs.io/en/latest/|Developer's Documentation]] page.
+{|
+! =constant
+! =object
+|-
+|pluginmanager.PLUGIN_ACTION_INIT
+|[https://tuiview.readthedocs.io/en/latest/tuiview_geolinkedviewers.html#tuiview.geolinkedviewers.GeolinkedViewers GeolinkedViewers]
+|-
+|pluginmanager.PLUGIN_ACTION_NEWVIEWER
+|[https://tuiview.readthedocs.io/en/latest/tuiview_viewerwindow.html#tuiview.viewerwindow.ViewerWindow ViewerWindow]
+|-
+|pluginmanager.PLUGIN_ACTION_NEWQUERY
+|[https://tuiview.readthedocs.io/en/latest/tuiview_querywindow.html#tuiview.querywindow.QueryDockWidget QueryDockWidget]
+|}
+
+Information on the internal classes of TuiView can be found at the [http://tuiview.readthedocs.io/en/latest/ Developer's Documentation] page.
 
 === Installing Plugin File ===
 
