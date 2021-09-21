@@ -2,19 +2,18 @@ A set of default colour ramps, derived from [[http://www.colorbrewer2.org|ColorB
 
 == Generalities ==
 
-Even though viewer is certainly more a data analysis framework than a data visualisation tool, it is worth noting that additional colour ramps can be added. Keep in mind that the choice of the colour ramp used to visualise your data can have [[http://diuf.unifr.ch/people/bertinie/visuale/2009/05/infovis_color_theory_in_few_li.html|a huge impact on the analysis' output and the way differences in the data are perceived]]. A particularly vicious example is [[http://blog.visual.ly/rainbow-color-scales/|the infamous "rainbow" colour ramp]] (here's [[http://www.research.ibm.com/people/l/lloydt/color/color.HTM|another classic read]]).
+
+Even though viewer is certainly more a data analysis framework than a data visualisation tool, it is worth noting that additional colour ramps can be added. Keep in mind that the choice of the colour ramp used to visualise your data can have [http://diuf.unifr.ch/people/bertinie/visuale/2009/05/infovis_color_theory_in_few_li.html a huge impact on the analysis' output and the way differences in the data are perceived]. A particularly vicious example is [http://blog.visual.ly/rainbow-color-scales/ the infamous "rainbow" colour ramp] (here's [http://www.research.ibm.com/people/l/lloydt/color/color.HTM another classic read]).
 
 == Custom ramps in viewer ==
 
-In viewer, colour ramps can be stored in a dedicated [[https://en.wikipedia.org/wiki/JSON|JSON]] file:
+In viewer, colour ramps can be stored in a dedicated [https://en.wikipedia.org/wiki/JSON JSON] file:
 * The file is not sensitive to indentation 
 * Comments are allowed (using JavaScript synthax)
 
 == Example colour ramps file ==
 
-{{{
-#!javascript
-
+```
 [
   {
     // A customised palette
@@ -64,18 +63,16 @@ In viewer, colour ramps can be stored in a dedicated [[https://en.wikipedia.org/
 ]
 
 
-}}}
+```
 
 == Loading custom colour ramps in viewer ==
 
-The presence of a custom colour ramps file is tested through an [[http://en.wikipedia.org/Environment_variable|environment variable]] named {{{VIEWER_EXTRA_RAMP}}}. 
+The presence of a custom colour ramps file is tested through an [http://en.wikipedia.org/Environment_variable environment variable] named `VIEWER_EXTRA_RAMP`. 
 
 On Unix:
 
-{{{
-#!bash
-
+```
 export TUIVIEW_EXTRA_RAMP="/usr/local/src/viewer/custompalettes.json"
-}}}
+```
 
 If a (correctedly formatted) file is present, it is loaded, and additional colour ramps are added to the default set.
