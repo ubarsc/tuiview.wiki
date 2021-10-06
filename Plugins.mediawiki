@@ -31,7 +31,7 @@ Information on the internal classes of TuiView can be found at the [http://tuivi
 Viewer searched for plugins in 3 locations upon startup:
 # a 'plugins' directory under where the 'tuiview' script is running
 # Any directories listed in the TUIVIEW_PLUGINS_PATH environment variable. Multiple directories can be listed and separated by ':' on Unix or ';' on Windows.
-# Under ~~/.tuiview/plugins where ~ is the user's home directory, or c:\Users\username\ .tuiview\plugins on Windows
+# Under ~/.tuiview/plugins where ~ is the user's home directory, or c:\Users\username\ .tuiview\plugins on Windows
 
 Note that these directories are searched in the order listed. Plugins with the same name found later will override those found first.
 
