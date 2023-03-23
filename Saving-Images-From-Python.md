@@ -7,7 +7,7 @@ Here is a simple example:
 ```python
 
 import sys
-from PyQt5.QtWidgts import QApplication
+from PyQt5.QtWidgets import QApplication
 from tuiview import geolinkedviewers
 
 ...
