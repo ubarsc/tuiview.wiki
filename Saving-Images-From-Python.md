@@ -4,11 +4,10 @@ The 'save current display' menu option is all very well for one off images, but 
 
 Here is a simple example:
 
-```
-#!python
+```python
 
 import sys
-from PyQt4.QtGui import QApplication
+from PyQt5.QtWidgts import QApplication
 from tuiview import geolinkedviewers
 
 ...
@@ -40,8 +39,8 @@ viewer.saveCurrentViewInternal(outFile)
 addRasterInternal can take an extra optional parameter - this is an instance of viewerstretch.ViewerStretch:
 
 
-```
-#!python
+
+```python
 
 from tuiview.viewerstretch import ViewerStretch
 ...
@@ -63,8 +62,7 @@ stretch = ViewerStretch.fromTextFileWithLUT(fileWithStretch)
 
 You can call resize() on the viewer instance, but that will set the entire size of the window including menu and frame etc. So resize so that the widget is resized to the requested dimensions (this will be size it is saved) use the resizeForWidgetSize() call:
 
-```
-#!python
+```python
 viewer.resizeForWidgetSize(500, 500)
 ```
 You may also wish to call viewer.zoomFullExtent() so the whole image fits in the new window.
@@ -73,15 +71,15 @@ You may also wish to call viewer.zoomFullExtent() so the whole image fits in the
 
 Use the addVectorInternal call:
 
-```
-#!python
+
+```python
 viewer.addVectorInternal(vectorFile)
 ```
 
 To change the properties (colour, line width etc) do this:
 
-```
-#!python
+
+```python
 # add the vector
 viewer.addVectorInternal(vectorFile)
 # now retrieve the 'layer' that represents the vector
@@ -98,8 +96,7 @@ viewer.viewwidget.update()
 ## Zooming to a specific location ##
 
 
-```
-#!python
+```python
 from tuiview.viewerwidget import GeolinkInfo
 ...
 # zoom to area of interest
