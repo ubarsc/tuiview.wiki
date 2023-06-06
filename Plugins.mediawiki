@@ -11,8 +11,8 @@ Your plugin must have the extension .py and be a normally import-able module wit
 name(), author() and description() take no parameters and simply return the name of the plugin, and the author respectively. action() takes 2 parameters: a constant to describe the action that has happened, and an object that is relevant. Here are the constants and objects that will be passed to action():
 
 {|
-! =constant
-! =object
+! constant
+! object
 |-
 |pluginmanager.PLUGIN_ACTION_INIT
 |[https://tuiview.readthedocs.io/en/latest/tuiview_geolinkedviewers.html#tuiview.geolinkedviewers.GeolinkedViewers GeolinkedViewers]
@@ -39,8 +39,7 @@ Note that these directories are searched in the order listed. Plugins with the s
 
 Here is an example of adding a custom action and a new menu to Viewer via a plugin:
 
-{{{
-#!python
+```python
 ...
 # event handler class - must be derived from QObject
 # so Qt's signal and slots system works
@@ -71,4 +70,4 @@ def action(actioncode, viewer):
         app = QApplication.instance()
         app.savePluginHandler(handler)
 
-}}}
+```
