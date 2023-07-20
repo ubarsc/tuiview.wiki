@@ -4,8 +4,7 @@ This page describes how to embed TuiView in another PyQt4 application.
 
 The recommended way to create TuiView windows in your own application is to use the [GeolinkedWindows](http://tuiview.org/sphinx/tuiview_geolinkedviewers.html#tuiview.geolinkedviewers.GeolinkedViewers) interface:
 
-```
-#!python
+```python
 import sys
 from PyQt4 import QtGui
 from tuiview import geolinkedviewers
@@ -23,8 +22,7 @@ viewer will be an instance of [ViewerWindow](http://tuiview.org/sphinx/tuiview_v
 
 You can also add the [TuiView widget](http://tuiview.org/sphinx/tuiview_viewerwidget.html#tuiview.viewerwidget.ViewerWidget) (the part of the window that holds the map) to your own windows and widgets:
 
-```
-#!python
+```python
 
 import sys
 from PyQt4 import QtGui
