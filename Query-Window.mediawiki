@@ -131,6 +131,6 @@ This feature can be handy if you need to swap between colour tables for some rea
 
 [Update]For manual classification. When this is set keyboard input is processed by the Query Window and put into the the specified column for rows that are selected. Input is separated by Enter. You can then do a Geographical Select and set all rows to a value, then do another select and so on.
 
-== Color Column ===
+== Color Column ==
 
 If there are Red, Green, Blue and Alpha columns defined for a file an artificial column named 'Color' will be created that is always the left most column. This column has color squares that show the colour that each raw has been assigned. This column has a different menu with just one option: 'Set color of selected rows'. This brings up a dialog that allows you to select a color. The selected rows then have this color set. The map window is also updated. Note that you can also change the Red/Green/Blue/Alpha columns with values directly and the map window gets updated also.
