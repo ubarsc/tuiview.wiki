@@ -1,8 +1,8 @@
-This page describes how to embed TuiView in another PyQt4 application.
+This page describes how to embed TuiView in another PyQt5 application.
 
 # Creating TuiView windows #
 
-The recommended way to create TuiView windows in your own application is to use the [GeolinkedWindows](http://tuiview.org/sphinx/tuiview_geolinkedviewers.html#tuiview.geolinkedviewers.GeolinkedViewers) interface:
+The recommended way to create TuiView windows in your own application is to use the [GeolinkedWindows](https://tuiview.readthedocs.io/en/latest/tuiview_geolinkedviewers.html#tuiview.geolinkedviewers.GeolinkedViewers) interface:
 
 ```python
 import sys
@@ -16,11 +16,11 @@ viewer = glviewers.newViewer()
 
 app.exec_()
 ```
-viewer will be an instance of [ViewerWindow](http://tuiview.org/sphinx/tuiview_viewerwindow.html#tuiview.viewerwindow.ViewerWindow). **Note:** you can pass a filename to the glviewers.newViewer() function to start with an open file, otherwise call addRasterInternal()/addVectorInternal() on the ViewerWindow instance to add files programmatically.
+viewer will be an instance of [ViewerWindow](https://tuiview.readthedocs.io/en/latest/tuiview_viewerwindow.html#tuiview.viewerwindow.ViewerWindow). **Note:** you can pass a filename to the glviewers.newViewer() function to start with an open file, otherwise call addRasterInternal()/addVectorInternal() on the ViewerWindow instance to add files programmatically.
 
 # Creating Tuiview widgets #
 
-You can also add the [TuiView widget](http://tuiview.org/sphinx/tuiview_viewerwidget.html#tuiview.viewerwidget.ViewerWidget) (the part of the window that holds the map) to your own windows and widgets:
+You can also add the [TuiView widget](https://tuiview.readthedocs.io/en/latest/tuiview_viewerwidget.html#tuiview.viewerwidget.ViewerWidget) (the part of the window that holds the map) to your own windows and widgets:
 
 ```python
 
