@@ -36,7 +36,7 @@ For Raster Layers there is one more option:
 
 ### Stretch ###
 
-Displays the [Stretch Window](Stretch Window) for this image.
+Displays the [Stretch Window](../Stretch-Window) for this image.
 
 ## For Vector Layers ##
 
