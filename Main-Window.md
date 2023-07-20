@@ -8,21 +8,21 @@ Although multiple images can be stacked on top of each other, TuiView was design
 
 These are shortcuts to commonly used items found in the menus. From left to right:
 
-* [Add Raster](#markdown-header-add-raster)
-* [Add Vector](#markdown-header-add-vector)
-* [Remove Layer](#markdown-header-remove-layer)
-* [Arrange Layers](#markdown-header-arrange-layers)
-* [New Window](#markdown-header-new-window)
+* [Add Raster](#add-raster)
+* [Add Vector](#add-vector)
+* [Remove Layer](#remove-layer)
+* [Arrange Layers](#arrange-layers)
+* [New Window](#new-window)
 * [Pan](#markdown-header-pan)
-* [Zoom In](#markdown-header-zoom-in)
-* [Zoom Out](#markdown-header-zoom-out)
-* [Zoom to Native](#markdown-header-zoom-to-native)
-* [Zoom to Full Extent](#markdown-header-zoom-to-full-extent)
-* [Follow Extent](#markdown-header-follow-extent)
-* [Query Tool](#markdown-header-query-tool)
-* [Vector Query Tool](#markdown-header-vector-query-tool)
-* [Profile/Ruler](#markdown-header-profileruler)
-* [Flicker](#markdown-header-flicker)
+* [Zoom In](#zoom-in)
+* [Zoom Out](#zoom-out)
+* [Zoom to Native](#zoom-to-native)
+* [Zoom to Full Extent](#zoom-to-full-extent)
+* [Follow Extent](#follow-extent)
+* [Query Tool](#query-tool)
+* [Vector Query Tool](#vector-query-tool)
+* [Profile/Ruler](#profileruler)
+* [Flicker](#flicker)
 
 ## File Menu ##
 
@@ -30,7 +30,8 @@ These are shortcuts to commonly used items found in the menus. From left to righ
 
 Displays a file open dialog to allow the user to browse to an image. All formats supported by GDAL are allowed. Multiple files can be selected at once. Starts in the directory of the top most raster layer, if there is one.
 
-it is highly recommended that any imagery loaded has pyramid layers and statistics calculated for better performance.
+it is highly recommended that any imagery loaded has pyramid layers and statistics calculated for better performance. One way to do this is
+to use the `rioscalcstats.py` utility from [RIOS](https://github.com/ubarsc/rios).
 
 Some zip files can also be opened directly now.
 
