@@ -51,7 +51,7 @@ Removes the top most layer
 
 ### Arrange Layers ###
 
-Displays the [Layer Window](Layer Window).
+Displays the [Layer Window](../Layer-Window).
 
 ### New Window ###
 
@@ -67,7 +67,7 @@ For tiling geo-linked windows over the screen area available. Presents a dialog 
 
 ### Default Stretch ###
 
-Brings up the [Default Stretch](Default Stretch) window so rules can be specified for choosing the stretch to use for a new particular image.
+Brings up the [Default Stretch](../Default-Stretch) window so rules can be specified for choosing the stretch to use for a new particular image.
 
 ### Save current display ###
 
@@ -89,11 +89,11 @@ Closes Viewer.
 
 ### Stretch ###
 
-Opens a [Stretch Window](Stretch Window) that operates on the top most raster image.
+Opens a [Stretch Window](../Stretch-Window) that operates on the top most raster image.
 
 ### Preferences ###
 
-Opens the [Preferences Window](Preferences Window).
+Opens the [Preferences Window](../Preferences-Window).
 
 ## View Menu ##
 
@@ -109,7 +109,7 @@ Enables the Zoom In tool. You can drag a rectangle to describe the area you wish
 
 Enables the Zoom Out tool. You can drag a rectangle to describe how much you want to zoom out by. The smaller the rectangle, the larger the amount it zooms out by. Or you can double clock  where you want the image centred and TuiView will zoom out to twice the area on that point.
 
-**Note:** that you can zoom in and out using the mouse scroll wheel. This behaviour can be changed in the [Preferences Window](Preferences Window). 
+**Note:** that you can zoom in and out using the mouse scroll wheel. This behaviour can be changed in the [Preferences Window](../Preferences-Window). 
 
 ### Zoom to Native ###
 
@@ -133,7 +133,7 @@ You can also hold the shift key down while rolling the mouse scroll wheel to get
 
 ### Query Tool ###
 
-Enables the Query Tool. This allows you to interrogate the values in the image by clicking the mouse cursor on the image. If there isn't a [Query Window](Query Window) already opened, a new one is created and the values displayed in it.
+Enables the Query Tool. This allows you to interrogate the values in the image by clicking the mouse cursor on the image. If there isn't a [Query Window](../Query-Window) already opened, a new one is created and the values displayed in it.
 The Query Tool is geolinked by default - moving the Query point in one Viewer moves is in all the others. This can be disabled by toggling the 'follow query tool' button on the Query Window.
 
 ### New Query Window ###
@@ -150,7 +150,7 @@ Starts a new Vector Query Window. Using this and the 'follow query tool' button 
 
 ### Profile/Ruler ###
 
-Enables the Profile tool. This allows you to specify a profile across an image by drawing a line with the mouse - left click on each vertex of the line and right click to finish. If the isn't a [Profile Window](Profile Window) already opened a new one is created and the profile and distance displayed in it. Start a new profile by left clicking again.
+Enables the Profile tool. This allows you to specify a profile across an image by drawing a line with the mouse - left click on each vertex of the line and right click to finish. If the isn't a [Profile Window](../Profile-Window) already opened a new one is created and the profile and distance displayed in it. Start a new profile by left clicking again.
 
 ### New Profile/Ruler Window ###
 
