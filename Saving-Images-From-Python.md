@@ -53,8 +53,7 @@ viewer.addRasterInternal(imgFile, stretch)
 ```
 You can also read in a saved stretch with the fromTextFileWithLUT or fromGDALFileWithLUT calls:
 
-```
-#!python
+```python
 stretch = ViewerStretch.fromTextFileWithLUT(fileWithStretch)
 ```
 
