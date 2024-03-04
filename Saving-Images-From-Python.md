@@ -72,7 +72,7 @@ Use the addVectorInternal call:
 
 
 ```python
-viewer.addVectorInternal(vectorFile)
+viewer.addVectorInternal(vectorFile, layerName)
 ```
 
 To change the properties (colour, line width etc) do this:
@@ -80,7 +80,7 @@ To change the properties (colour, line width etc) do this:
 
 ```python
 # add the vector
-viewer.addVectorInternal(vectorFile)
+viewer.addVectorInternal(vectorFile, layerName)
 # now retrieve the 'layer' that represents the vector
 vecLayer = viewer.viewwidget.layers.getTopVectorLayer()
 # set any properties
