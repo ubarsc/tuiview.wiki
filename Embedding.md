@@ -6,15 +6,15 @@ The recommended way to create TuiView windows in your own application is to use 
 
 ```python
 import sys
-from PyQt4 import QtGui
+from PyQt5.QtWidgets import QApplication
 from tuiview import geolinkedviewers
 
-app = QtGui.QApplication(sys.argv)
+app = QApplication(sys.argv)
 
 glviewers = geolinkedviewers.GeolinkedViewers()
 viewer = glviewers.newViewer()
 
-app.exec_()
+app.exec()
 ```
 viewer will be an instance of [ViewerWindow](https://tuiview.readthedocs.io/en/latest/tuiview_viewerwindow.html#tuiview.viewerwindow.ViewerWindow). **Note:** you can pass a filename to the glviewers.newViewer() function to start with an open file, otherwise call addRasterInternal()/addVectorInternal() on the ViewerWindow instance to add files programmatically.
 
@@ -25,12 +25,12 @@ You can also add the [TuiView widget](https://tuiview.readthedocs.io/en/latest/t
 ```python
 
 import sys
-from PyQt4 import QtGui
+from PyQt5.QtWidgets import QApplication, QWidget, QVBoxLayout
 from tuiview import viewerwidget
 
-app = QtGui.QApplication(sys.argv)
-w = QtGui.QWidget()
-layout = QtGui.QVBoxLayout()
+app = QApplication(sys.argv)
+w = QWidget()
+layout = QVBoxLayout()
 map = viewerwidget.ViewerWidget(w)
 layout.addWidget(map)
 w.setLayout(layout)
@@ -39,6 +39,6 @@ w.move(300, 300)
 w.setWindowTitle('Simple')
 w.show()
 
-app.exec_()
+app.exec()
 
 ```
