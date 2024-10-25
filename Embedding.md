@@ -1,4 +1,4 @@
-This page describes how to embed TuiView in another PyQt5 application.
+This page describes how to embed TuiView in another PyQt5/PySide6 application.
 
 # Creating TuiView windows #
 
@@ -6,7 +6,13 @@ The recommended way to create TuiView windows in your own application is to use 
 
 ```python
 import sys
+
+# Import correct module for your TuiView version (use only one of the lines below!)
+# PyQt5/TuiView <= 1.2.*
 from PyQt5.QtWidgets import QApplication
+# PySide6/TuiView >= 1.3.*
+from PySide6.QtWidgets import QApplication
+
 from tuiview import geolinkedviewers
 
 app = QApplication(sys.argv)
@@ -25,7 +31,13 @@ You can also add the [TuiView widget](https://tuiview.readthedocs.io/en/latest/t
 ```python
 
 import sys
+
+# Import correct module for your TuiView version (use only one of the lines below!)
+# PyQt5/TuiView <= 1.2.*
 from PyQt5.QtWidgets import QApplication, QWidget, QVBoxLayout
+# PySide6/TuiView >= 1.3.*
+from PySide6.QtWidgets import QApplication, QWidget, QVBoxLayout
+
 from tuiview import viewerwidget
 
 app = QApplication(sys.argv)
