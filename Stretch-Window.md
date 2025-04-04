@@ -12,7 +12,7 @@ There are 4 basic ways in which a image is displayed:
 
 ## Pseudo Color Combo Box ##
 
-This is to the right of the Mode Combo Box. In Pseudo Color mode this is enabled, and allows the user to choose which color ramp is used to display the data. It is disabled for all other modes. The default colour ramps are taken from [Colorbrewer: Color Advice for Maps](http://colorbrewer2.org/). Additional color ramps can be loaded using the instructions under: [Using customised colour ramps](Using customised colour ramps). 
+This is to the right of the Mode Combo Box. In Pseudo Color mode this is enabled, and allows the user to choose which color ramp is used to display the data. It is disabled for all other modes. The default colour ramps are taken from [Colorbrewer: Color Advice for Maps](http://colorbrewer2.org/). Additional color ramps can be loaded using the instructions under: [[Using customised colour ramps|Using-customised-colour-ramps]]. 
 
 ## Bands Combo Box ##
 
@@ -40,15 +40,15 @@ Note that the default Alpha value for all of these is zero so images 'underneath
 
 # Tool Bar #
 
-When displayed from the [Main Window](Main Window) or the [Layer Window](Layer Window) there are extra buttons that appear at the top of this window that allow you to interact with the stretch from the current image. These are not available from the [Default Stretch](Default Stretch) window.
+When displayed from the [[Main Window|Main-Window]] or the [[Layer Window|Layer-Window]] there are extra buttons that appear at the top of this window that allow you to interact with the stretch from the current image. These are not available from the [[Default Stretch|Default-Stretch]] window.
 
 Also, when displayed from the Main Window, this sub window is dockable and can be un-docked from the window by dragging. 
 
 * Apply Stretch. The currently defined stretch is applied to the image in the current window and the display updated. Click this when you have finished making changes to the stretch options.
 * Apply Stretch to All. The currently defined stretch is applied all the images open in the current window and the display updated. Click this when you have finished making changes to the stretch options. Note that all images should match in their number of bands etc.
 * Local Stretch. When selecting linear, standard deviation, or histogram stretch; statistics are gathered from the area of the image visible in the viewer window rather than using the whole of image statistics.
-* Save Stretch and Lookup Table. Saves the currently selected stretch to the image file. This stretch is then used when the image is subsequently opened again. This stretch will override the rules defined in the [Default Stretch](Default Stretch) window.
-* Delete stretch. Deletes the saved stretch (if any) from the current image. Next time the image is opened the rules in  the [Default Stretch](Default Stretch) window are used.
+* Save Stretch and Lookup Table. Saves the currently selected stretch to the image file. This stretch is then used when the image is subsequently opened again. This stretch will override the rules defined in the [[Default Stretch|Default-Stretch]] window.
+* Delete stretch. Deletes the saved stretch (if any) from the current image. Next time the image is opened the rules in  the [[Default Stretch|Default-Stretch]] window are used.
 * Save stretch and lookup table. This will prompt you for a .stretch file which will then have the stretch and lookup table written into it in JSON format. 
 * Import stretch and lookup table from GDAL dataset. If you have a file where the stretch and lookup table has been saved into it you can select it here and the stretch and lookup table from this file will be used to display the current file. Note: the changes are applied immediately. You may want to use this to present a consistent stretch across multiple files.
 * Import stretch and lookup table from a text file. If you have saved a .stretch file previously you can select it here  and the stretch and lookup table from this file will be used to display the current file. Note: the changes are applied immediately. You may want to use this to present a consistent stretch across multiple files. Also, you may have changed the contents of the .stretch file to reflect a specialised stretch and this is a way of applying it to an image file.
