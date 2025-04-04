@@ -4,7 +4,7 @@ This window contains a number of rules stacked in a vertical tab arrangement. Ea
 
 When a new file is opened, these rules are evaluated in order (Rule 1 first, then Rule 2 and so on). The first rule that matches is chosen and the stretch defined used to open the file. 
 
-Note that stretches can be saved into a file which overrides the default stretch when opened. Edit the stretch from the [Main Window](../Main-Window) or [Layer Window](wiki/Layer-Window) to do this.
+Note that stretches can be saved into a file which overrides the default stretch when opened. Edit the stretch from the [[Main Window|Main-Window]] or [[Layer Window|Layer-Window]] to do this.
 
 When Viewer is first opened a default set of stretches is created.
 
@@ -24,7 +24,7 @@ You can make this rule match images with a color table in a specific band by cha
 
 ### The Stretch ###
 
-The details of the stretch are documented in the [Stretch Window](wiki/Stretch-Window).
+The details of the stretch are documented in the [[Stretch Window|Stretch-Window]].
 
 ## Adding and deleting Rules ##
 
