@@ -22,6 +22,18 @@ name(), author() and description() take no parameters and simply return the name
 |-
 |pluginmanager.PLUGIN_ACTION_NEWQUERY
 |[https://tuiview.readthedocs.io/en/latest/tuiview_querywindow.html#tuiview.querywindow.QueryDockWidget QueryDockWidget]
+|-
+|pluginmanager.PLUGIN_ACTION_NEWSTRETCH
+|[https://tuiview.readthedocs.io/en/latest/tuiview_stretchdialog.html#tuiview.stretchdialog.StretchDockWidget StretchDockWidget]
+|-
+|pluginmanager.PLUGIN_ACTION_NEWLAYER
+|[https://tuiview.readthedocs.io/en/latest/tuiview_layerwindow.html#tuiview.layerwindow.LayerWindow LayerWindow]
+|-
+|pluginmanager.PLUGIN_ACTION_NEWPROFILE
+|[https://tuiview.readthedocs.io/en/latest/tuiview_profilewindow.html#tuiview.profilewindow.ProfileDockWidget ProfileDockWidget]
+|-
+|pluginmanager.PLUGIN_ACTION_NEWVECTORQUERY
+|[https://tuiview.readthedocs.io/en/latest/tuiview_vectorquerywindow.html#tuiview.vectorquerywindow.VectorQueryDockWidget VectorQueryDockWidget]
 |}
 
 Information on the internal classes of TuiView can be found at the [http://tuiview.readthedocs.io/en/latest/ Developer's Documentation] page.
@@ -67,7 +79,5 @@ def action(actioncode, viewer):
         mymenu.addAction(myaction)
 
         # make sure the object isn't garbage collected
-        app = QApplication.instance()
-        app.savePluginHandler(handler)
-
+        viewer.plugins.append(handler)
 ```
