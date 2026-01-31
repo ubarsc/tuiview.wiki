@@ -1,5 +1,8 @@
 == Developing Viewer Plugins ==
 
+There is now a [https://ubarsc.github.io/tutorial/2026/01/26/tuiview-plugins.html blog post] about existing
+plugins and developing your own.
+
 === Creating a Plugin File ===
 
 Your plugin must have the extension .py and be a normally import-able module with these 3 functions:
